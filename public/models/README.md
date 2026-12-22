@@ -1,0 +1,1 @@
+Place the creator-authorized, license-verified player.glb file here. Do not commit a Sketchfab model file until its download permission and attribution requirements have been checked.
